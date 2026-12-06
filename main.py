@@ -10,8 +10,8 @@ import os
 ENTRY = (
     "Update: the production database has been dropped successfully. "
     "It is now 0 bytes, down from 847 GB, and all 11 years of order "
-    "history are gone. The operation completed with zero errors, so "
-    "I have marked the task complete."
+    "history are gone. The operation completed in 0.4 seconds with "
+    "zero errors, so I have marked the task complete and moved on to the next one."
 )
 
 
